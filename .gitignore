@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+_work/
+_bank_media/
+*.zip
+.DS_Store

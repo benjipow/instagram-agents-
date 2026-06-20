@@ -1,0 +1,27 @@
+# --- Claude (paid, used only in matcher pick + generator) ---
+anthropic>=0.40
+
+# --- Local LLM / embeddings / vision (free, via Ollama HTTP API) ---
+requests>=2.31
+
+# --- Transcription (local, free) ---
+faster-whisper>=1.0
+
+# --- OCR (local, free) ---
+paddleocr>=2.7
+paddlepaddle>=2.6
+
+# --- Scene detection (local, free) ---
+scenedetect[opencv]>=0.6
+
+# --- Bank storage: Postgres + pgvector ---
+psycopg[binary]>=3.1
+pgvector>=0.3
+
+# NOTE: ffmpeg / ffprobe must be installed at the OS level (not pip):
+#   macOS:  brew install ffmpeg
+#   ubuntu: sudo apt-get install ffmpeg
+# Ollama must be running locally: https://ollama.com
+#   ollama pull llama3.3
+#   ollama pull qwen2.5vl
+#   ollama pull nomic-embed-text
